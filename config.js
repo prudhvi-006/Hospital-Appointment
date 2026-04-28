@@ -1,0 +1,1 @@
+window.API_BASE = 'https://appointment-app-kxd5.onrender.com';
